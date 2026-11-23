@@ -1,29 +1,5 @@
 [
   {
-    "event_name": "癒しフェア",
-    "event_url": "https://www.a-advice.com/tokyo_2026/",
-    "admission_type": "商談/一般",
-    "venue": "西4ホール",
-    "period": "2026年11月22日（日）～2026年11月23日（月）",
-    "hours": "10:00-18:00\n（最終日は1時間前に終了）",
-    "admission_fee": "￥1000",
-    "organizer": "株式会社エルアウラ",
-    "contact": "癒しフェア事務局\nEmail：iyashifair@elaura-mail.jp",
-    "logo_url": ""
-  },
-  {
-    "event_name": "東京ネイルエキスポ2026",
-    "event_url": "https://www.nail.or.jp/nailevent/nailexpo26/index.html",
-    "admission_type": "商談/一般",
-    "venue": "西1・2ホール",
-    "period": "2026年11月22日（日）～2026年11月23日（月）",
-    "hours": "10:00-18:30\n（最終日は30分前に終了）",
-    "admission_fee": "￥2200\n（ウェブをご参照ください）",
-    "organizer": "NPO法人日本ネイリスト協会",
-    "contact": "NPO法人日本ネイリスト協会 事務局\nTEL：\n03-3500-1580\nFAX：\n03-3500-1608",
-    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26002101J.jpg"
-  },
-  {
     "event_name": "ビジネスチャンスEXPO in TOKYO",
     "event_url": "https://bizchanexpo.tokyo/",
     "admission_type": "商談",
