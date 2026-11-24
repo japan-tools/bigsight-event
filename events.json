@@ -672,6 +672,18 @@
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26026001J.jpg"
   },
   {
+    "event_name": "令和8年度TOKYO障害者マッチング応援フェスタ",
+    "event_url": "https://syougai-matching.metro.tokyo.lg.jp/",
+    "admission_type": "一般",
+    "venue": "南3・4ホール",
+    "period": "2026年12月22日（火）～2026年12月23日（水）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料",
+    "organizer": "東京都、東京労働局、(公財)東京しごと財団",
+    "contact": "TOKYO障害者マッチング応援フェスタ事務局\nTEL：\n03-5545-5774\nEmail：info@syougai-matching.metro.tokyo.lg.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26025101J.jpg"
+  },
+  {
     "event_name": "第41回 ネプコンジャパン",
     "event_url": "https://www.nepconjapan.jp/tokyo/ja-jp.html",
     "admission_type": "商談",
@@ -1224,6 +1236,138 @@
     "logo_url": ""
   },
   {
+    "event_name": "健康博覧会2027",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030701J.jpg"
+  },
+  {
+    "event_name": "健康食品&サプリメントEXPO",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030702J.jpg"
+  },
+  {
+    "event_name": "オーガニック&ナチュラルEXPO",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030703J.jpg"
+  },
+  {
+    "event_name": "健康&美容ファクトリーEXPO",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030704J.jpg"
+  },
+  {
+    "event_name": "ボディ＆マインドリカバリーEXPO",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030705J.jpg"
+  },
+  {
+    "event_name": "ビューティー&ウェルネスEXPO",
+    "event_url": "https://www.this.ne.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "健康博覧会事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030706J.jpg"
+  },
+  {
+    "event_name": "Care Show Japan2027",
+    "event_url": "https://www.care-show.com/",
+    "admission_type": "商談",
+    "venue": "西2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン(株)",
+    "contact": "Care Show Japan事務局\nTEL：\n0352961009\nEmail：info@care-show.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030707J.jpg"
+  },
+  {
+    "event_name": "ロンジェビティカンファレンス2027",
+    "event_url": "https://www.longevity-conference.jp/",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
+    "organizer": "インフォーマ マーケッツ ジャパン（株）",
+    "contact": "ロンジェビカンファレンス事務局\nTEL：\n03-5296-1025\nEmail：h-expo-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030708J.jpg"
+  },
+  {
+    "event_name": "メディケアフーズ展2027",
+    "event_url": "https://www.care-show.com/medicarefoods/",
+    "admission_type": "商談",
+    "venue": "西2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン(株)",
+    "contact": "Care Show Japan事務局\nTEL：\n0352961009\nEmail：info@care-show.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030709J.jpg"
+  },
+  {
+    "event_name": "ヘルスケアIT 2027",
+    "event_url": "https://www.care-show.com/healthit/",
+    "admission_type": "商談",
+    "venue": "西2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン(株)",
+    "contact": "Care Show Japan事務局\nTEL：\n0352961009",
+    "logo_url": ""
+  },
+  {
+    "event_name": "アクティブシニアNEXT 2027",
+    "event_url": "https://www.care-show.com/active_senior_next/",
+    "admission_type": "商談",
+    "venue": "西2ホール",
+    "period": "2027年03月17日（水）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン(株)",
+    "contact": "Care Show Japan事務局\nTEL：\n0352961009",
+    "logo_url": ""
+  },
+  {
     "event_name": "第11回有明骨董ワールド",
     "event_url": "https://www.kottouichi.com",
     "admission_type": "一般",
@@ -1380,6 +1524,18 @@
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26002811J.jpg"
   },
   {
+    "event_name": "インターペット東京～人とペットの豊かな暮らしフェア～",
+    "event_url": "https://interpets.jp.messefrankfurt.com/tokyo/ja.html",
+    "admission_type": "商談/一般",
+    "venue": "東1-4・7・8ホール",
+    "period": "2027年04月01日（木）～2027年04月04日（日）",
+    "hours": "10:00-17:00\n（最終日は30分前に終了）",
+    "admission_fee": "（ウェブをご参照ください）",
+    "organizer": "（一社）ペットフード協会／（一社）日本ペット用品工業会／メッセフランクフルト ジャパン（株）",
+    "contact": "メッセフランクフルト ジャパン株式会社\nTEL：\n03-3262-8460\nEmail：info@interpets.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028701J.jpg"
+  },
+  {
     "event_name": "Japan IT Week 春 2027",
     "event_url": "https://www.japan-it.jp/it/ja-jp.html",
     "admission_type": "商談",
@@ -1500,7 +1656,7 @@
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26014401J.jpg"
   },
   {
-    "event_name": "第31回  日本のファッション 輸出 EXPO【春】",
+    "event_name": "第31回 Made in Japan ファッション EXPO【春】ー 生地・縫製・匠の技術 ー",
     "event_url": "https://www.fashion-tokyo.jp/hub/ja-jp/about/jfa.html",
     "admission_type": "商談",
     "venue": "西1-4ホール",
@@ -1509,7 +1665,7 @@
     "admission_fee": "未定\n（ウェブをご参照ください）",
     "organizer": "RX Japan(同)",
     "contact": "FaW TOKYO 事務局\nTEL：\n03-6739-4108\nEmail：fw.jp@rxglobal.com",
-    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26014402J.jpg"
+    "logo_url": ""
   },
   {
     "event_name": "第31回 ブランド＆デザイナー EXPO【春】",
@@ -1894,5 +2050,65 @@
     "organizer": "RX Japan(同)",
     "contact": "マーケティングWeek 事務局\nTEL：\n03-6739-4128\nEmail：spex.jp@rxglobal.com",
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26014910J.jpg"
+  },
+  {
+    "event_name": "医療機器の製造・設計に関する展示会・セミナー Medtec Japan",
+    "event_url": "https://medtecjapan.com/",
+    "admission_type": "商談",
+    "venue": "東5・6ホール",
+    "period": "2027年04月21日（水）～2027年04月23日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
+    "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034\nEmail：MedtecJapan@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028901J.jpg"
+  },
+  {
+    "event_name": "Medical Electronics Expo 医療用エレクトロニクス展",
+    "event_url": "https://medtecjapan.com/",
+    "admission_type": "商談",
+    "venue": "東5・6ホール",
+    "period": "2027年04月21日（水）～2027年04月23日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーママーケッツジャパン株式会社内　Medtec Japan事務局",
+    "contact": "Medtec Japan事務局\nTEL：\n03-5296-1034\nEmail：MedtecJapan@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028902J.jpg"
+  },
+  {
+    "event_name": "Medical ICT / Home Healthcare Expo 医療ICT・在宅医療展",
+    "event_url": "https://medtecjapan.com/",
+    "admission_type": "商談",
+    "venue": "東5・6ホール",
+    "period": "2027年04月21日（水）～2027年04月23日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
+    "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034\nEmail：medtecjapan-operation-jp@informa.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028903J.jpg"
+  },
+  {
+    "event_name": "メディカルシティ・災害医療・防災安全展",
+    "event_url": "https://medtecjapan.com/",
+    "admission_type": "商談",
+    "venue": "東5・6ホール",
+    "period": "2027年04月21日（水）～2027年04月23日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
+    "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034\nEmail：medtecjapan-operation-jp@informa.com",
+    "logo_url": ""
+  },
+  {
+    "event_name": "Test Kit Expo 検査キット 完成品＆開発展",
+    "event_url": "https://medtecjapan.com/",
+    "admission_type": "商談",
+    "venue": "東5・6ホール",
+    "period": "2027年04月21日（水）～2027年04月23日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
+    "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028905J.jpg"
   }
 ]
