@@ -2014,5 +2014,101 @@
     "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
     "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034",
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028905J.jpg"
+  },
+  {
+    "event_name": "SUPER COMIC CITY 34",
+    "event_url": "https://akaboo.jp/event/item/20208466.html",
+    "admission_type": "一般",
+    "venue": "東1-8ホール",
+    "period": "2027年05月03日（月）～2027年05月04日（火）",
+    "hours": "10:30-15:00",
+    "admission_fee": "未定",
+    "organizer": "赤ブーブー通信社",
+    "contact": "赤ブーブー通信社\nTEL：\n0332258520",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26018801J.jpg"
+  },
+  {
+    "event_name": "FIELDSTYLE TOKYO 2027",
+    "event_url": "https://www.nagoyatv.com/fieldstyle/",
+    "admission_type": "一般",
+    "venue": "東4-8ホール",
+    "period": "2027年05月08日（土）～2027年05月09日（日）",
+    "hours": "10:00-18:00",
+    "admission_fee": "未定",
+    "organizer": "FIELDSTYLE実行委員会 / メ～テレ",
+    "contact": "FIELDSTYLE実行委員会",
+    "logo_url": ""
+  },
+  {
+    "event_name": "第27回 総務・人事・経理Week【東京｜5月】",
+    "event_url": "https://www.office-expo.jp/tokyo/ja-jp.html",
+    "admission_type": "商談",
+    "venue": "東1-6・8ホール",
+    "period": "2027年05月12日（水）～2027年05月14日（金）",
+    "hours": "10:00-18:00\n（最終日は1時間前に終了）",
+    "admission_fee": "未定\n（ウェブをご参照ください）",
+    "organizer": "RX Japan(同)",
+    "contact": "総務・人事・経理 Week 事務局\nTEL：\n03-6739-4113\nEmail：office-expo.jp@rxglobal.com",
+    "logo_url": ""
+  },
+  {
+    "event_name": "第4回 SPEXA  -SPACE BUSINESS EXPO-",
+    "event_url": "https://www.spexa.jp/tokyo/ja-jp.html",
+    "admission_type": "商談",
+    "venue": "南1-4ホール",
+    "period": "2027年05月12日（水）～2027年05月14日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "未定\n（ウェブをご参照ください）",
+    "organizer": "RX Japan(同)",
+    "contact": "SPEXA 【国際】宇宙ビジネス展 事務局\nTEL：\n03-6739-4132\nEmail：spexa.jp@rxglobal.com",
+    "logo_url": ""
+  },
+  {
+    "event_name": "ビューティーワールド 東京",
+    "event_url": "https://beautyworld-japan.jp.messefrankfurt.com/tokyo/ja.html",
+    "admission_type": "商談",
+    "venue": "東1-8ホール",
+    "period": "2027年05月17日（月）～2027年05月19日（水）",
+    "hours": "5/17～18 10:00～18:00, 5/19 10:00～16:30",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "メッセフランクフルト ジャパン（株）",
+    "contact": "ビューティーワールド 事務局\nTEL：\n03-3262-8939\nEmail：info@beautyworldjapan.com",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26029101J.jpg"
+  },
+  {
+    "event_name": "ifia/HFE JAPAN 2027[アイフィア・ジャパン]第32回 国際食品素材/添加物展・会議",
+    "event_url": "https://www.ifiajapan.com/",
+    "admission_type": "商談",
+    "venue": "南1・2・4ホール",
+    "period": "2027年05月19日（水）～2027年05月21日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "￥3000 (事前登録者無料)\n（ウェブをご参照ください）",
+    "organizer": "食品化学新聞社",
+    "contact": "ifia/HFE JAPAN事務局（食品化学新聞社）\nTEL：\n03-3238-7520\nFAX：\n03-3238-7898\nEmail：ifia@foodchemicalnews.co.jp",
+    "logo_url": ""
+  },
+  {
+    "event_name": "HFE JAPAN 2027[エイチエフイー・ジャパン]第25回 健康／機能性食品素材展・会議",
+    "event_url": "https://www.ifiajapan.com/",
+    "admission_type": "商談",
+    "venue": "南1・2・4ホール",
+    "period": "2027年05月19日（水）～2027年05月21日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "￥3000 (事前登録者無料)\n（ウェブをご参照ください）",
+    "organizer": "食品化学新聞社",
+    "contact": "ifia/HFE JAPAN事務局（食品化学新聞社）\nTEL：\n03-3238-7520\nFAX：\n03-3238-7898\nEmail：ifia@foodchemicalnews.co.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26008702J.jpg"
+  },
+  {
+    "event_name": "キャリタス就活フォーラム",
+    "event_url": "https://job.career-tasu.jp/event/",
+    "admission_type": "一般",
+    "venue": "東1-3ホール",
+    "period": "2027年05月22日（土）～2027年05月22日（土）",
+    "hours": "11:00-17:00",
+    "admission_fee": "無料",
+    "organizer": "株式会社キャリタス",
+    "contact": "キャリタス就活フォーラム\nTEL：\n03-5804-5537\nEmail：forum@career-tasu.co.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26010701J.jpg"
   }
 ]
