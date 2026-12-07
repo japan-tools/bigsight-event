@@ -1035,7 +1035,7 @@
     "event_name": "ロンジェビティカンファレンス2027",
     "event_url": "https://www.longevity-conference.jp/",
     "admission_type": "商談",
-    "venue": "西1・2ホール",
+    "venue": "西1ホール",
     "period": "2027年03月17日（水）～2027年03月19日（金）",
     "hours": "10:00-17:00",
     "admission_fee": "無料 (要登録)\n（ウェブをご参照ください）",
@@ -1078,6 +1078,18 @@
     "organizer": "インフォーマ マーケッツ ジャパン(株)",
     "contact": "Care Show Japan事務局\nTEL：\n0352961009",
     "logo_url": ""
+  },
+  {
+    "event_name": "マーケティング・テクノロジーフェア 東京 2027",
+    "event_url": "https://www.tfm-japan.com/",
+    "admission_type": "商談",
+    "venue": "西3・4ホール",
+    "period": "2027年03月18日（木）～2027年03月19日（金）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "インフォーマ マーケッツ ジャパン株式会社",
+    "contact": "マーケティング・テクノロジーフェア運営事務局\nTEL：\n03-5296-1020\nEmail：info@ecfair.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25030801J.jpg"
   },
   {
     "event_name": "第11回有明骨董ワールド",
