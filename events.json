@@ -1,29 +1,5 @@
 [
   {
-    "event_name": "インターンシップ＆キャリア発見EXPO",
-    "event_url": "https://job.mynavi.jp/conts/event/2028/10783/index.html",
-    "admission_type": "一般",
-    "venue": "南1-4ホール",
-    "period": "2026年12月12日（土）～2026年12月12日（土）",
-    "hours": "12:00-17:00",
-    "admission_fee": "無料",
-    "organizer": "（株）マイナビ",
-    "contact": "マイナビイベント首都圏運営事務局\nEmail：seminar@mynavi.jp",
-    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26000401J.jpg"
-  },
-  {
-    "event_name": "体験型！インターンシップ＆キャリアフェスタ",
-    "event_url": "https://job.mynavi.jp/conts/event/2028/10915/index.html",
-    "admission_type": "一般",
-    "venue": "南1-4ホール",
-    "period": "2026年12月12日（土）～2026年12月12日（土）",
-    "hours": "11:00-18:30",
-    "admission_fee": "無料",
-    "organizer": "（株）マイナビ",
-    "contact": "マイナビイベント首都圏運営事務局\nEmail：seminar@mynavi.jp",
-    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26000402J.jpg"
-  },
-  {
     "event_name": "Eight EXPO 2026 冬",
     "event_url": "https://eight-event.8card.net/eightexpo/?code=eightexpo202612_bigsight",
     "admission_type": "商談",
