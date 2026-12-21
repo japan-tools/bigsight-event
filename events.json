@@ -492,6 +492,18 @@
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26002601J.jpg"
   },
   {
+    "event_name": "就活直前EXPO",
+    "event_url": "https://job.mynavi.jp/conts/event/2028/11130/index.html",
+    "admission_type": "一般",
+    "venue": "西1-4ホール",
+    "period": "2027年02月27日（土）～2027年02月28日（日）",
+    "hours": "12:00-17:00",
+    "admission_fee": "無料",
+    "organizer": "（株）マイナビ",
+    "contact": "マイナビイベント首都圏運営事務局\nEmail：seminar@mynavi.jp",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26003301J.jpg"
+  },
+  {
     "event_name": "日経メッセ2027　街づくり・店づくり総合展",
     "event_url": "https://messe.nikkei.co.jp/",
     "admission_type": "商談",
@@ -1186,6 +1198,18 @@
     "organizer": "サイクルモード実行委員会",
     "contact": "サイクルモード事務局\nTEL：\n06-6947-0284\nFAX：\n06-6944-9912\nEmail：cycle@cyclemode.net",
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26012001J.jpg"
+  },
+  {
+    "event_name": "ドールズ パーティー57",
+    "event_url": "https://dollfie.volks.co.jp/event/dolpa/",
+    "admission_type": "一般",
+    "venue": "南1・2ホール",
+    "period": "2027年04月18日（日）～2027年04月18日（日）",
+    "hours": "11:00-16:00",
+    "admission_fee": "￥3000 (前売あり)\n（ウェブをご参照ください）",
+    "organizer": "ボークス",
+    "contact": "イベント事務局",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028201J.jpg"
   },
   {
     "event_name": "NexTech Week 2027【春】",
