@@ -12,6 +12,18 @@
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26025901J.jpeg"
   },
   {
+    "event_name": "コミックマーケット109",
+    "event_url": "https://www.comiket.co.jp/",
+    "admission_type": "一般",
+    "venue": "東1-3・7・8ホール、西1-4ホール、南1-4ホール、屋上展示場",
+    "period": "2026年12月29日（火）～2026年12月31日（木）",
+    "hours": "10:30-17:00\n（最終日は1時間前に終了）",
+    "admission_fee": "￥5000\n（ウェブをご参照ください）",
+    "organizer": "コミックマーケット準備会／有限会社コミケット",
+    "contact": "コミックマーケット準備会",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/25028201J.jpg"
+  },
+  {
     "event_name": "第41回 ネプコンジャパン",
     "event_url": "https://www.nepconjapan.jp/tokyo/ja-jp.html",
     "admission_type": "商談",
@@ -525,18 +537,6 @@
     "admission_fee": "￥10000 (事前登録者無料)",
     "organizer": "一般社団法人日本能率協会、一般社団法人日本ホテル協会、一般社団法人日本旅館協会、一般社団法人国際観光日本レストラン協会、公益社団法人国際観光施設協会",
     "contact": "FOODEX JAPAN 事務局\nEmail：foodex@jma.or.jp",
-    "logo_url": ""
-  },
-  {
-    "event_name": "グロース就活DXPO’27【春】",
-    "event_url": "https://growth.dxpo.jp/real/",
-    "admission_type": "一般",
-    "venue": "南1ホール",
-    "period": "2027年03月14日（日）～2027年03月14日（日）",
-    "hours": "10:00-17:00",
-    "admission_fee": "無料 (要登録)",
-    "organizer": "ブティックス株式会社",
-    "contact": "グロース就活 事務局(ブティックス(株)内)\nTEL：\n03-6809-5911\nEmail：info@growth.dxpo.jp",
     "logo_url": ""
   },
   {
@@ -1474,6 +1474,18 @@
     "organizer": "インフォーマ マーケッツ ジャパン株式会社内　Medtec Japan 事務局",
     "contact": "Medtec Japan 事務局\nTEL：\n03-5296-1034",
     "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26028905J.jpg"
+  },
+  {
+    "event_name": "Startup JAPAN 2027【春】",
+    "event_url": "https://eight-event.8card.net/lp/startup-japan/?code=sj_venue_bigsight&utm_source=venue&utm_medium=offline&utm_campaign=sj&utm_content=bigsight",
+    "admission_type": "商談",
+    "venue": "西1・2ホール",
+    "period": "2027年04月27日（火）～2027年04月28日（水）",
+    "hours": "10:00-17:00",
+    "admission_fee": "無料 (要登録)",
+    "organizer": "Sansan株式会社",
+    "contact": "Sansan株式会社 Eightイベント事務局\nEmail：event_support+expo@8card.net",
+    "logo_url": "https://www.bigsight.jp/visitor/event/img/thumbnail/26031701J.jpg"
   },
   {
     "event_name": "SUPER COMIC CITY 34",
